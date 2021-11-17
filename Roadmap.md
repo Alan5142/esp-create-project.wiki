@@ -1,0 +1,6 @@
+- [ ] Add a non-interactive CLI mode
+- [ ] Add IDF detection
+- [ ] Allow using an example project from esp-idf
+- [ ] Allow creation of new templates
+- [ ] Keep a local copy of the template
+- [ ] Add CPM.CMake feature to projects
